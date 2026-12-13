@@ -14,8 +14,13 @@ use these assets, provided that appropriate credit is given.
 
 License: https://creativecommons.org/licenses/by/4.0/
 
+
 ### Third-Party Assets
-Third-party assets are NOT covered by the licenses above.
-They remain under their respective original licenses.
+
+All sound and audio files used in this project were obtained from third-party websites and were not originally created by the project author.
+
+These assets are NOT covered by the licenses above and remain under their respective original licenses.
 
 Please check the original licenses before using or redistributing them.
+
+https://pixabay.com/sound-effects/
