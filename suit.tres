@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://d2h28nycw5x61"]
+
+[ext_resource type="Texture2D" uid="uid://c31cd2u2mchcd" path="res://suitsheet.png" id="1_ta2ng"]
+[ext_resource type="Script" uid="uid://b2dm7cg5w2pv2" path="res://item_data.gd" id="2_ecjoj"]
+
+[resource]
+script = ExtResource("2_ecjoj")
+item_name = "Suit"
+price = 7
+icon = ExtResource("1_ta2ng")
+effect = 3
+amount = 1.5
+display = 1

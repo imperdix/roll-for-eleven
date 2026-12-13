@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b8268svcmnw0e"]
+
+[ext_resource type="Texture2D" uid="uid://btexbkt6typub" path="res://amfisprite.png" id="1_utbsk"]
+[ext_resource type="Script" uid="uid://b2dm7cg5w2pv2" path="res://item_data.gd" id="2_i1l60"]
+[ext_resource type="PackedScene" uid="uid://bqdoq3poet0xo" path="res://ampifliermodel.glb" id="3_utbsk"]
+
+[resource]
+script = ExtResource("2_i1l60")
+item_name = "Amp"
+icon = ExtResource("1_utbsk")
+effect = 5
+amount = 2.0
+display = 2
+table_scene = ExtResource("3_utbsk")
+table_position = Vector3(55, 9, -30)

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c6iis5nk7hide"
+path="res://.godot/imported/button click.mp3-705bfda6c6269f914838b5f13eefdcc8.mp3str"
+
+[deps]
+
+source_file="res://button click.mp3"
+dest_files=["res://.godot/imported/button click.mp3-705bfda6c6269f914838b5f13eefdcc8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

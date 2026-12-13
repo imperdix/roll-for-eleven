@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cvxmrvxyqd174"]
+
+[ext_resource type="Texture2D" uid="uid://bxwwdda7jet3t" path="res://combosheet.png" id="1_jcqb6"]
+[ext_resource type="Script" uid="uid://b2dm7cg5w2pv2" path="res://item_data.gd" id="2_3luyt"]
+
+[resource]
+script = ExtResource("2_3luyt")
+item_name = "Combo"
+price = 6
+icon = ExtResource("1_jcqb6")
+effect = 4
+amount = 0.5
+display = 1

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://jer780jvcca7"]
+
+[ext_resource type="Texture2D" uid="uid://b134e4et3la33" path="res://chipssprite.png" id="1_4jxyh"]
+[ext_resource type="Script" uid="uid://b2dm7cg5w2pv2" path="res://item_data.gd" id="2_5i6xw"]
+[ext_resource type="PackedScene" uid="uid://38fo0r84nfca" path="res://chipsmodel.glb" id="3_4jxyh"]
+
+[resource]
+script = ExtResource("2_5i6xw")
+item_name = "Chip Bag"
+description = "Base Bonus"
+price = 4
+icon = ExtResource("1_4jxyh")
+effect = 2
+amount = 50.0
+display = 2
+table_scene = ExtResource("3_4jxyh")
+table_position = Vector3(-55, 8, -30)

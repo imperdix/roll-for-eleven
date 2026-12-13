@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://d3ngr7xvpxdv3"]
+
+[ext_resource type="Texture2D" uid="uid://xbo5285e5fqw" path="res://backupdicesheet.png" id="1_6un0p"]
+[ext_resource type="Script" uid="uid://b2dm7cg5w2pv2" path="res://item_data.gd" id="2_d8o1o"]
+
+[resource]
+script = ExtResource("2_d8o1o")
+item_name = "Backup Dice"
+description = "A failed roll is thrown again for free. Works 2 times per round."
+price = 6
+icon = ExtResource("1_6un0p")
+effect = 1
+amount = 2.0

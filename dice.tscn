@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d2wlgqievlexu"]
+
+[ext_resource type="PackedScene" uid="uid://328vpliy4xhp" path="res://zar.glb" id="1_m4jp2"]
+[ext_resource type="Material" uid="uid://e8k7emtncj3" path="res://dice_material.tres" id="2_qu4n6"]
+
+[node name="zar2" unique_id=937112273 instance=ExtResource("1_m4jp2")]
+
+[node name="zar" parent="." index="0" unique_id=602988629]
+unique_name_in_owner = true
+material_override = ExtResource("2_qu4n6")
+surface_material_override/0 = ExtResource("2_qu4n6")

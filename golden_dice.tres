@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://khr8040coewm"]
+
+[ext_resource type="Texture2D" uid="uid://dnv4dghc1p34w" path="res://goldendiceview.png" id="1_1bmlo"]
+[ext_resource type="Script" uid="uid://b2dm7cg5w2pv2" path="res://item_data.gd" id="2_epos5"]
+
+[resource]
+script = ExtResource("2_epos5")
+item_name = "Golden Die"
+icon = ExtResource("1_1bmlo")

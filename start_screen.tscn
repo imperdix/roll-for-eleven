@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://b82pdnuk05g5y"]
+
+[ext_resource type="Script" uid="uid://di3yghrpqyuir" path="res://start.gd" id="1_ncxyx"]
+
+[node name="StartScreen" type="Node2D" unique_id=1430244294]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1714847151]
+
+[node name="StartScreen" type="ColorRect" parent="CanvasLayer" unique_id=1302076100 node_paths=PackedStringArray("start_button", "god_check")]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+script = ExtResource("1_ncxyx")
+start_button = NodePath("VBoxContainer/Start")
+god_check = NodePath("VBoxContainer/GodMod")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/StartScreen" unique_id=1625251903]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 24
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/StartScreen/VBoxContainer" unique_id=842593056]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 96
+bbcode_enabled = true
+text = "[center][wave amp=25.0 freq=3.0][color=#ffcc33]ELEVEN[/color][/wave][/center]"
+fit_content = true
+scroll_active = false
+
+[node name="Label" type="Label" parent="CanvasLayer/StartScreen/VBoxContainer" unique_id=1212949988]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Roll 10 or more. Crank it to 11."
+horizontal_alignment = 1
+
+[node name="Start" type="Button" parent="CanvasLayer/StartScreen/VBoxContainer" unique_id=1923086590]
+custom_minimum_size = Vector2(240, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 32
+text = "START"
+
+[node name="GodMod" type="CheckButton" parent="CanvasLayer/StartScreen/VBoxContainer" unique_id=518485159]
+layout_mode = 2
+size_flags_horizontal = 4
